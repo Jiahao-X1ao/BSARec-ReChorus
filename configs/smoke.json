@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "smoke",
+  "kind": "smoke",
+  "description": "Two very short limited-data epochs for each model/dataset pair. Never included in formal result summaries.",
+  "requires_selected": false,
+  "datasets": ["Grocery_and_Gourmet_Food", "MovieLens_1M"],
+  "models": ["BSARec", "SASRecCE", "GRU4RecCE"],
+  "seeds": [2023],
+  "defaults": {
+    "device": "cpu", "epochs": 2, "patience": 2,
+    "batch_size": 16, "eval_batch_size": 16,
+    "lr": 0.001, "weight_decay": 0.0,
+    "emb_size": 16, "history_max": 10, "num_layers": 1, "num_heads": 2,
+    "hidden_size": 16, "alpha": 0.5, "c": 5,
+    "beta_mode": "vector", "learnable_alpha": 0, "dropout": 0.2,
+    "grad_clip": 1.0, "num_workers": 0, "num_threads": 2,
+    "max_train_examples": 64, "max_eval_examples": 32
+  },
+  "variants": [{"name": "smoke", "params": {}}]
+}

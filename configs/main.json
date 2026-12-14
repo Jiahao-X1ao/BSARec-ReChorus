@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "main",
+  "kind": "formal",
+  "description": "Three models, two datasets, three seeds: 18 formal runs. Reuse validation-selected settings.",
+  "requires_selected": true,
+  "datasets": ["Grocery_and_Gourmet_Food", "MovieLens_1M"],
+  "models": ["BSARec", "SASRecCE", "GRU4RecCE"],
+  "seeds": [2024, 2025, 2026],
+  "defaults": {
+    "device": "cuda", "epochs": 200, "patience": 20,
+    "batch_size": 256, "eval_batch_size": 128,
+    "lr": 0.001, "weight_decay": 0.0,
+    "emb_size": 64, "history_max": 50, "num_layers": 2, "num_heads": 2,
+    "hidden_size": 64, "alpha": 0.5, "c": 5,
+    "beta_mode": "vector", "learnable_alpha": 0, "dropout": 0.5,
+    "grad_clip": 1.0, "num_workers": 0, "num_threads": 4
+  },
+  "variants": [{"name": "main", "params": {}}]
+}
